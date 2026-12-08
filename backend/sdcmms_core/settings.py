@@ -55,13 +55,14 @@ DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
         "NAME": os.environ.get("SDCMMS_DB_NAME", "sdcmms_db"),
-        "USER": os.environ.get("SDCMMS_DB_USER", "root"),
+        "USER": os.environ.get("SDCMMS_DB_USER", "4R7DFaH6TGLrnuw.root"),
         "PASSWORD": os.environ.get("SDCMMS_DB_PASS", ""),
-        "HOST": os.environ.get("SDCMMS_DB_HOST", "127.0.0.1"),
-        "PORT": os.environ.get("SDCMMS_DB_PORT", "3306"),
+        "HOST": os.environ.get("SDCMMS_DB_HOST", "gateway01.ap-northeast-1.prod.aws.tidbcloud.com"),
+        "PORT": os.environ.get("SDCMMS_DB_PORT", "4000"),
         "OPTIONS": {
             "charset": "utf8mb4",
             "init_command": "SET sql_mode='STRICT_TRANS_TABLES'",
+            "ssl": {"ssl_mode": "REQUIRED"},
         },
     }
 }
